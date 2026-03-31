@@ -1,0 +1,43 @@
+venue-->
+venue_id
+name
+city
+capacity
+
+team-->
+team_id
+name
+home_city
+
+match-->
+match_id
+match_date
+venue_id
+home_team_id &&away_team's team_id
+winner_team_id
+
+player-->
+player_id
+name
+role
+nationality
+team_id
+
+player_match_stats-->
+ stat_id
+ player_id 
+ match_id 
+ runs_scored 
+ balls_per_player 
+ wickets_taken 
+ catches
+
+ umpire-->
+ umpire_id
+ name
+ nationality
+
+ match_umire-->
+ match_id
+ umpire_id
+ role
